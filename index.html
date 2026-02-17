@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Blog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>My Personal Blog</h1>
+            <p class="tagline">Thoughts, stories and ideas</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="blog-posts">
+            <article class="post">
+                <div class="post-image">
+                    <img src="data:image/jpeg;base64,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" alt="Web Development">
+                </div>
+                <div class="post-header">
+                    <h2>Getting Started with Web Development</h2>
+                    <div class="post-meta">
+                        <span class="date">February 15, 2026</span>
+                        <span class="category">Technology</span>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </article>
+
+            <article class="post">
+                <div class="post-image">
+                    <img src="https://via.placeholder.com/800x400/764ba2/ffffff?text=Minimalist+Design" alt="Minimalist Design">
+                </div>
+                <div class="post-header">
+                    <h2>The Art of Minimalist Design</h2>
+                    <div class="post-meta">
+                        <span class="date">February 10, 2026</span>
+                        <span class="category">Design</span>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </article>
+
+            <article class="post">
+                <div class="post-image">
+                    <img src="https://via.placeholder.com/800x400/4CAF50/ffffff?text=Better+Habits" alt="Better Habits">
+                </div>
+                <div class="post-header">
+                    <h2>Building Better Habits in 2026</h2>
+                    <div class="post-meta">
+                        <span class="date">February 5, 2026</span>
+                        <span class="category">Lifestyle</span>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </article>
+        </section>
+
+        <aside class="sidebar">
+            <div class="widget">
+                <h3>About Me</h3>
+                <p>Welcome to my blog! I write about technology, design, and life. Join me on this journey of learning and sharing.</p>
+            </div>
+
+            <div class="widget">
+                <h3>Categories</h3>
+                <ul class="categories">
+                    <li><a href="#technology">Technology</a></li>
+                    <li><a href="#design">Design</a></li>
+                    <li><a href="#lifestyle">Lifestyle</a></li>
+                    <li><a href="#travel">Travel</a></li>
+                </ul>
+            </div>
+
+            <div class="widget">
+                <h3>Recent Posts</h3>
+                <ul class="recent-posts">
+                    <li><a href="#post1">Getting Started with Web Development</a></li>
+                    <li><a href="#post2">The Art of Minimalist Design</a></li>
+                    <li><a href="#post3">Building Better Habits in 2026</a></li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 My Personal Blog. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
